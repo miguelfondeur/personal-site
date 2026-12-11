@@ -73,6 +73,19 @@ layout: layout.html
                               <source src="https://res.cloudinary.com/delgggt32/video/upload/v1778719299/taggy-bot_lofp1c.mp4" type="video/mp4">
                            </video>
                         </div>
+                     {% elsif item.data.id == "brickArt" %}
+                        <div class="work-header-image">
+                           <video
+                              controls=""
+                              width="100%"
+                              height="100%"
+                              style="object-fit: cover; aspect-ratio: 16 / 9;"
+                              alt="BrickArt Demo Video Demo"
+                              loading="lazy"
+                           >
+                              <source src="https://res.cloudinary.com/delgggt32/video/upload/v1793987976/Brick_Art_Creator_-_Final_tvnx1r.mp4">
+                           </video>
+                        </div>
                      {% else %}
                         <div class="work-header-image">
                            <img src="{{ item.data.header_image }}" alt="Example image of {{ item.data.name }}">
